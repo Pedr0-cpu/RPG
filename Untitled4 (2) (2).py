@@ -4,7 +4,7 @@ import time
 amarelo = "\033[33m"
 reset = "\033[0m"
 
-
+print("funcionou?")
 
 
 print("Bem-vindo ao Grandioso porem Perigoso! Mundo de ADVENTURE TIME!")
